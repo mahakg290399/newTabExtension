@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="settings">
+            <button id="testBtn"
+                style="margin-right: 10px; padding: 5px 10px; background: #28a745; color: white; border: none; border-radius: 4px; cursor: pointer;">Test</button>
+            <label class="toggle-container">
+                <input type="checkbox" id="openInNewTab">
+                <span class="toggle-text">Open in new tab</span>
+            </label>
+        </div>
+
+        <div class="grid-container">
+            <div class="platform-card" data-url="https://chatgpt.com">
+                <div class="card-header">
+                    <div class="platform-logo">🤖</div>
+                    <div class="platform-info">
+                        <h3>ChatGPT</h3>
+                        <p>OpenAI's conversational AI</p>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="search-container">
+                        <input type="text" placeholder="Ask ChatGPT anything..." class="search-input"
+                            data-platform="chatgpt">
+                        <button class="search-btn">→</button>
+                    </div>
+                    <div class="quick-actions">
+                        <button class="action-btn" data-action="creative">Creative Writing</button>
+                        <button class="action-btn" data-action="code">Code Help</button>
+                        <button class="action-btn" data-action="explain">Explain Topic</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="platform-card" data-url="https://perplexity.ai">
+                <div class="card-header">
+                    <div class="platform-logo">🔍</div>
+                    <div class="platform-info">
+                        <h3>Perplexity</h3>
+                        <p>AI-powered search engine</p>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="search-container">
+                        <input type="text" placeholder="Search with AI..." class="search-input"
+                            data-platform="perplexity">
+                        <button class="search-btn">→</button>
+                    </div>
+                    <div class="quick-actions">
+                        <button class="action-btn" data-action="research">Research</button>
+                        <button class="action-btn" data-action="news">Latest News</button>
+                        <button class="action-btn" data-action="facts">Quick Facts</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="platform-card" data-url="https://gemini.google.com">
+                <div class="card-header">
+                    <div class="platform-logo">✨</div>
+                    <div class="platform-info">
+                        <h3>Gemini</h3>
+                        <p>Google's AI assistant</p>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="search-container">
+                        <input type="text" placeholder="Chat with Gemini..." class="search-input"
+                            data-platform="gemini">
+                        <button class="search-btn">→</button>
+                    </div>
+                    <div class="quick-actions">
+                        <button class="action-btn" data-action="analyze">Analyze</button>
+                        <button class="action-btn" data-action="plan">Make Plans</button>
+                        <button class="action-btn" data-action="learn">Learn</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="platform-card" data-url="https://claude.ai">
+                <div class="card-header">
+                    <div class="platform-logo">🧠</div>
+                    <div class="platform-info">
+                        <h3>Claude</h3>
+                        <p>Anthropic's AI assistant</p>
+                    </div>
+                </div>
+                <div class="card-content">
+                    <div class="search-container">
+                        <input type="text" placeholder="Ask Claude..." class="search-input" data-platform="claude">
+                        <button class="search-btn">→</button>
+                    </div>
+                    <div class="quick-actions">
+                        <button class="action-btn" data-action="write">Writing</button>
+                        <button class="action-btn" data-action="think">Deep Thinking</button>
+                        <button class="action-btn" data-action="help">Get Help</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
